@@ -1,0 +1,12 @@
+[project]
+name = "openclaw-mexc-stack"
+version = "0.2.0"
+description = "Production-like scaffold: MEXC public data -> SQLite -> Streamlit"
+requires-python = ">=3.10"
+dependencies = [
+  "streamlit>=1.44.0",
+  "pandas>=2.2.0",
+]
+
+[tool.streamlit]
+# placeholder for local settings through .streamlit/config.toml if needed
